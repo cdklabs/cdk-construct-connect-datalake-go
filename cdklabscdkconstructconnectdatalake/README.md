@@ -78,7 +78,7 @@ import "github.com/cdklabs/cdk-construct-connect-datalake-go/cdklabscdkconstruct
 cdklabscdkconstructconnectdatalake.NewDataLakeAccess(this, jsii.String("DataLakeAccess"), &DataLakeAccessProps{
 	InstanceId: jsii.String("xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"),
 	 // Your Connect instance ID
-	DatasetIds: []*string{
+	DatasetIds: &[]*string{
 		*cdklabscdkconstructconnectdatalake.DataType_CONTACT_RECORD,
 		jsii.String("contact_statistic_record"),
 	},
@@ -106,7 +106,7 @@ connectInstance := awscdk.NewCfnInstance(this, jsii.String("ConnectInstance"), &
 
 dataLake := cdklabscdkconstructconnectdatalake.NewDataLakeAccess(this, jsii.String("DataLakeAccess"), &DataLakeAccessProps{
 	InstanceId: connectInstance.attrId,
-	DatasetIds: []*string{
+	DatasetIds: &[]*string{
 		*cdklabscdkconstructconnectdatalake.DataType_CONTACT_RECORD,
 	},
 })
@@ -127,7 +127,7 @@ import "github.com/cdklabs/cdk-construct-connect-datalake-go/cdklabscdkconstruct
 
 cdklabscdkconstructconnectdatalake.NewDataLakeAccess(this, jsii.String("DataLakeAccess"), &DataLakeAccessProps{
 	InstanceId: jsii.String("xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"),
-	DatasetIds: []*string{
+	DatasetIds: &[]*string{
 		*cdklabscdkconstructconnectdatalake.DataType_CONTACT_RECORD,
 		jsii.String("contact_statistic_record"),
 	},
@@ -151,7 +151,7 @@ import "github.com/cdklabs/cdk-construct-connect-datalake-go/cdklabscdkconstruct
 // First Connect instance data lake setup
 dataLake1 := cdklabscdkconstructconnectdatalake.NewDataLakeAccess(this, jsii.String("DataLakeAccess1"), &DataLakeAccessProps{
 	InstanceId: jsii.String("xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"),
-	DatasetIds: []*string{
+	DatasetIds: &[]*string{
 		*cdklabscdkconstructconnectdatalake.DataType_CONTACT_RECORD,
 		*cdklabscdkconstructconnectdatalake.DataType_AGENT_STATISTIC_RECORD,
 	},
@@ -160,7 +160,7 @@ dataLake1 := cdklabscdkconstructconnectdatalake.NewDataLakeAccess(this, jsii.Str
 // Second Connect instance data lake setup
 dataLake2 := cdklabscdkconstructconnectdatalake.NewDataLakeAccess(this, jsii.String("DataLakeAccess2"), &DataLakeAccessProps{
 	InstanceId: jsii.String("yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy"),
-	DatasetIds: []*string{
+	DatasetIds: &[]*string{
 		*cdklabscdkconstructconnectdatalake.DataType_CONTACT_RECORD,
 		*cdklabscdkconstructconnectdatalake.DataType_CONTACT_FLOW_EVENTS,
 	},
